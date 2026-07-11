@@ -1,0 +1,19 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Hiragino Sans", "Meiryo", sans-serif; background: #f5f6fa; color: #2d3436; }
+header { background: #632ca6; color: #fff; padding: 16px 24px; display: flex; align-items: center; gap: 24px; }
+header h1 { font-size: 18px; }
+nav a { color: #e0d4f7; text-decoration: none; margin-right: 16px; font-size: 14px; }
+nav a:hover { color: #fff; }
+main { max-width: 800px; margin: 24px auto; padding: 0 16px; }
+section { background: #fff; border-radius: 8px; padding: 20px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+section h2 { font-size: 16px; margin-bottom: 12px; color: #632ca6; }
+button { background: #632ca6; color: #fff; border: none; border-radius: 6px; padding: 10px 16px; margin: 4px 6px 4px 0; cursor: pointer; font-size: 14px; }
+button:hover { background: #7c3fd0; }
+button.danger { background: #d63031; }
+button.warn { background: #e17055; }
+#log, .result { margin-top: 12px; padding: 10px; background: #f1f2f6; border-radius: 6px; font-size: 13px; font-family: monospace; min-height: 24px; white-space: pre-wrap; }
+ul#product-list { list-style: none; }
+ul#product-list li { padding: 8px; border-bottom: 1px solid #eee; }
+form label { display: block; margin: 10px 0 4px; font-size: 14px; }
+form input { width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 6px; font-size: 14px; }
+.note { font-size: 12px; color: #636e72; margin-top: 8px; }

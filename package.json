@@ -1,0 +1,12 @@
+{
+  "name": "datadog-rum-hands-on",
+  "version": "1.0.0",
+  "description": "Datadog DEM (RUM + Session Replay) 学習用サンプルアプリ",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

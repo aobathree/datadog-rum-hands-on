@@ -1,0 +1,3 @@
+node_modules/
+# 実際のDatadog認証情報はコミットしない (テンプレートは datadog-config.example.js)
+public/datadog-config.js

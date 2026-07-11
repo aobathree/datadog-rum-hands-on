@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RUM Hands-on | ホーム</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="datadog-config.js"></script>
+  <script src="datadog-init.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🐶 RUM Hands-on Shop</h1>
+    <nav>
+      <a href="index.html">ホーム</a>
+      <a href="shop.html">ショップ</a>
+      <a href="checkout.html">チェックアウト</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>1. JavaScriptエラーを起こす (→ Errors)</h2>
+      <button class="danger" onclick="throwError()">未捕捉エラーを投げる</button>
+      <button class="warn" onclick="reportCustomError()">カスタムエラーを送信 (addError)</button>
+      <p class="note">RUM Explorer で type:error として表示され、Error Tracking にも集約されます。</p>
+    </section>
+
+    <section>
+      <h2>2. APIを呼ぶ (→ Resources)</h2>
+      <button onclick="callApi('/api/products')">正常なAPI</button>
+      <button onclick="callApi('/api/slow')">遅いAPI (3秒)</button>
+      <button class="danger" onclick="callApi('/api/error')">失敗するAPI (500)</button>
+      <button class="warn" onclick="callApi('/api/flaky')">気まぐれAPI (50%失敗)</button>
+      <div id="log"></div>
+      <p class="note">type:resource で fetch の duration やステータスコードが確認できます。</p>
+    </section>
+
+    <section>
+      <h2>3. 重い処理を実行する (→ Long Tasks)</h2>
+      <button onclick="heavyTask()">メインスレッドを1秒ブロック</button>
+      <p class="note">type:long_task として記録され、体感の「カクつき」が可視化されます。</p>
+    </section>
+
+    <section>
+      <h2>4. カスタムアクションを送る (→ Actions)</h2>
+      <button onclick="sendCustomAction()">「クーポン適用」アクションを送信</button>
+      <p class="note">自動収集のクリックに加え、addAction でビジネスイベントも送れます。</p>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RUM Hands-on | ショップ</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="datadog-config.js"></script>
+  <script src="datadog-init.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🐶 RUM Hands-on Shop</h1>
+    <nav>
+      <a href="index.html">ホーム</a>
+      <a href="shop.html">ショップ</a>
+      <a href="checkout.html">チェックアウト</a>
+    </nav>
+  </header>
+  <main>
+    <section>
+      <h2>商品一覧</h2>
+      <p class="note">ページ表示時に /api/products を fetch しています。ページ遷移は View として記録されます。</p>
+      <ul id="product-list"><li>読み込み中...</li></ul>
+      <button onclick="location.href='checkout.html'">チェックアウトへ進む</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+  <script>loadProducts();</script>
+</body>
+</html>
